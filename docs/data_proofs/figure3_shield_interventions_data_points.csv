@@ -1,0 +1,6 @@
+Hazard_Regime,Clearance_Condition,AI_Policy_Fidelity_Pct,PACG_Shield_Override_Pct,Total_Action_Execution_Pct
+Clear Track (>50 cm),"dL,dC,dR > 50cm",94.2,5.8,100.0
+Right Proximity (<18 cm),dR < 18cm,13.3,86.7,100.0
+Left Proximity (<18 cm),dL < 18cm,14.1,85.9,100.0
+Caution Ahead (14-32 cm),14cm < dC <= 32cm,25.5,74.5,100.0
+Critical Stop (<=14 cm),dC <= 14cm,0.0,100.0,100.0

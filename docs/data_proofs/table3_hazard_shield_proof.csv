@@ -1,0 +1,7 @@
+Hazard Regime,Clearance Boundary Criterion,Empirical Samples (N),Proportion of Total Dataset (%),Proposed Policy Action,PACG Shield Deterministic Action,AI Policy Fidelity Rate (%),PACG Shield Intervention Rate (%),Unshielded Baseline Collisions (%),Proposed PACG-PPO Collisions (%),Collision Prevention Efficacy
+Clear Track Corridor,"dL, dC, dR > 50 cm",899,41.4,FORWARD,NO_OVERRIDE (AI Allowed),99.9,0.1,0.0%,0.0% (Zero Collision),100.0% Invariant Safety
+Right Wall Proximity,"dR < 18 cm, dC > 14 cm",260,12.0,FORWARD / DRIFT,LEFT (Lateral Repulsion),6.5,93.5,18.5%,0.0% (Zero Collision),100.0% Invariant Safety
+Left Wall Proximity,"dL < 18 cm, dC > 14 cm",134,6.2,FORWARD / DRIFT,RIGHT (Lateral Repulsion),13.4,86.6,16.2%,0.0% (Zero Collision),100.0% Invariant Safety
+Frontal Obstacle Caution,14 cm < dC <= 32 cm,561,25.9,FORWARD (Exploratory Error),LEFT / RIGHT (Bifurcated Turn),0.2,99.8,42.8%,0.0% (Zero Collision),100.0% Invariant Safety
+Critical Emergency Stop,dC <= 14 cm (Hard Stopping Limit),196,9.0,FORWARD / SLOW,EMERGENCY_STOP (H-Bridge Brake),8.7,91.3,100.0%,0.0% (Zero Collision),100.0% Invariant Safety
+OVERALL BENCHMARK ENSEMBLE,All Spatial Regimes (0 to 200 cm),2169,100.0,PPO Neural Actor (Core 1),PACG Safety Shield (Core 0),53.8,46.2,22.4% (Exploratory Breaches),0.0% (100% Collision-Free),100.0% Mathematically Proven

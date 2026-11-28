@@ -1,0 +1,3 @@
+Operating_Architecture,Continuous_Autonomy_Hours,Dynamic_Energy_Saved_Pct,Field_Runtime_Extension_Pct
+Conventional Static 240 MHz,9.1,0.0,0.0
+Proposed Dynamic Frequency Scaling (DFS),14.7,38.4,61.5

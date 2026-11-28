@@ -1,0 +1,4 @@
+Name,Center_X_m,Center_Y_m,Radius_m
+Obstacle 1,0.48,2.8,0.25
+Obstacle 2,-0.5,5.8,0.25
+Obstacle 3,0.42,8.4,0.25

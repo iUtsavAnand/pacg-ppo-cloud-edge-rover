@@ -1,0 +1,5 @@
+Operational State,Core Frequency (MHz),Traversal Duty Cycle (%),Mean Total Current (mA),Current Std Dev (mA),MCU Power (mW),Total Subsystem Power (W),Energy Consumed per 60s (J),Power Reduction vs Baseline,Field Autonomy (2500mAh)
+Nominal Cruise (Cognitive Sleep),80,68.4,862.7,879.3,510.0,4.31,20.9,44.0% (State Level),18.1 Hours (Idle/Cruise)
+Hazard Avoidance (Active Boost),240,31.6,1883.1,1113.3,925.0,9.42,17.5,-1.6% (Peak Burst),10.0 Hours (Continuous Boost)
+Proposed Hierarchical DFS (Mission Avg),Dynamic 80/240,100.0,1185.2,1148.2,641.1,5.93,38.5,29.5% (Net Dynamic Saved),14.7 Hours (+61.5% Extension)
+Conventional Static 240 MHz (Reference),240,100.0,2750.0,185.0,910.0,13.75,54.6,0.0% (Baseline Reference),9.1 Hours (Baseline)

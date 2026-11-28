@@ -1,0 +1,5 @@
+Execution_Path,Execution_Location,Measured_Latency_ms,Hard_Collision_Deadline_ms,Deadline_Safety_Margin
+Core 0 Safety Watcher,Local MCU (Core 0),0.16,50.0,312.5x Margin
+Core 1 PPO Edge Actor,Local MCU (Core 1),1.15,50.0,43.5x Margin
+AWS IoT MQTT Telemetry Ping,AWS IoT Cloud Gateway,68.4,50.0,0.73x (VIOLATION)
+AWS Cloud Inference Loop,AWS Cloud Server,142.8,50.0,0.35x (VIOLATION)

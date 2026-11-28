@@ -1,0 +1,54 @@
+# Build & IDE artifacts
+.pio/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.elf
+*.bin
+*.exe
+*.out
+build/
+Debug/
+Release/
+.venv/
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.code-workspace
+
+# Academic reports, archives, & LaTeX bundles (kept locally, excluded from GitHub)
+*.docx
+*.pptx
+*.pdf
+*.zip
+*.tex
+overleaf_package/
+PAPER_WRITTEN_CONTENT.txt
+figures/
+tables/
+fig1.png
+fig2.png
+fig3.png
+fig4.png
+
+# Generator, scratch, & legacy draft scripts
+generate_*.py
+create_*.py
+plot_*.py
+serve_downloads.py
+view_tables.html
+scratch/
+test_*
+page*.png
+Task*.cpp
+Task*.txt
+src/README
+
+# Secrets & private keys
+certs/*.key
+certs/*.crt
+.env

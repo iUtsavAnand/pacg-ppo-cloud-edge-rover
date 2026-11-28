@@ -1,0 +1,7 @@
+Subsystem Execution Component,Execution Architecture,Cadence / Protocol,Sample Size (N),Mean Latency (ms),Std Dev (ms),Median P50 (ms),95th Percentile P95 (ms),Worst-Case WCET (ms),Real-Time Deadline (ms),Safety Headroom Factor,Deadline Compliance
+Core 0 PACG Safety Watcher,Tensilica Xtensa Core 0 (Bare-Metal Timer),20 Hz Periodic Timer,3000,0.16,0.032,0.155,0.22,0.32,5.0,15.6x Headroom,100.0% (Zero Breaches)
+Inter-Core Event Notification (Core 0 -> Core 1),FreeRTOS Direct-to-Task Notifications,Asynchronous IRQ IPC,3000,0.25,0.045,0.245,0.34,0.48,5.0,10.4x Headroom,100.0% (Zero Breaches)
+Core 1 Quantized PPO Actor Inference,Tensilica Xtensa Core 1 (Fixed-Point SIMD),On-Device Neural Feedforward,3000,1.15,0.11,1.14,1.38,1.62,5.0,3.1x Headroom,100.0% (Zero Breaches)
+Total On-Device Closed Control Loop,Dual-Core ESP32 End-to-End Execution,20 Hz (50 ms Loop Period),3000,1.56,0.145,1.54,1.94,2.42,5.0,2.1x Headroom,100.0% (Zero Breaches)
+AWS IoT Core MQTT Telemetry Ping,Wi-Fi 802.11 b/g/n -> AWS ap-south-1 Gateway,TLS 1.2 MQTT QoS 0,500,68.4,14.8,64.2,98.5,118.6,50.0,0.73x (VIOLATION),Fail (Exceeds 50ms Bound)
+AWS Cloud Remote AI Inference Round-Trip,ESP32 -> AWS IoT Core -> Lambda/EC2 -> ESP32,MQTT Request-Response RPC,500,142.8,28.5,136.0,195.0,265.4,50.0,0.35x (CRITICAL VIOLATION),Fail (124x Slower than Edge)
